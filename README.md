@@ -1,6 +1,5 @@
 # case-study-for-NIP
-# Ex. No: 12 – Packet Tracer: Use Ping and Traceroute to Test Network Connectivity
-# Date: 10/12/2026
+# Ex. No: 11-Case Study
 Enterprise Case Study: Vanguard Logistics & Retail Corp.
 Company Background
 Vanguard Logistics & Retail Corp. is expanding its regional operations and requires a complete overhaul of its network infrastructure. As the newly hired Junior Network Engineering Team, your task is to design, simulate, and verify three distinct network topologies in Cisco Packet Tracer (Lab1.pka, Lab2.pka, and Lab3.pka). Each topology must contain at least 30 active nodes (routers, switches, PCs, servers, and IoT devices) and achieve 100% end-to-end connectivity.
